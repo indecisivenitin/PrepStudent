@@ -13,17 +13,17 @@ const Navbar = () => {
   }; 
 
   return (
-    <nav className="bg-blue-500 shadow-xl rounded-2xl md:rounded-xl md:mx-4 p-4 sticky top-0 z-50 transition-all duration-300 mt-2">
+    <nav className="bg-blue-500 shadow-xl   w-[96%] ml-2 rounded-2xl lg:w-[98%] lg:ml-5 lg:rounded-xl lg:mx-4 p-4 sticky top-0 z-50 transition-all duration-300 mt-2">
       <div className="flex justify-between items-center max-w-7xl mx-auto">
         {/* Logo and Home Link */}
         <Link to={isHomePage ? "/" : "/homepage"} className="flex items-center space-x-3">
-          <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-lg">
+          <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-lg lg:-ml-64">
             <span role="img" aria-label="Books emoji" className="text-blue-600 text-xl">
               📚
             </span>
           </div>
-          <h1 className="text-white font-extrabold text-2xl tracking-wide">
-            Prep<span className="text-gray-900">Student</span>
+          <h1 className="text-white text-sm font-extrabold lg:text-2xl tracking-wide ">
+            Prep<span className="text-gray-900 text-sm md:text-base lg:text-lg">Student</span>
           </h1>
         </Link>
 
@@ -39,7 +39,7 @@ const Navbar = () => {
 
           {isHomePage && (
             <Link to="/exam">
-              <button className="bg-white text-blue-600 font-semibold px-6 py-2 rounded-full shadow-lg hover:bg-gray-100 active:scale-95 transition-all duration-300">
+              <button className="bg-white text-blue-600 px-2 py-1 text-sm font-semibold lg:px-6 lg:py-2 rounded-full shadow-lg hover:bg-gray-100 active:scale-95 transition-all duration-300 lg:-mr-0">
                 Take a Test
               </button>
             </Link>
@@ -48,7 +48,7 @@ const Navbar = () => {
           {(isHomePage || isExamPage) && (
             <button
               onClick={handleLogout}
-              className="bg-white text-black font-semibold px-6 py-2 rounded-full shadow-lg hover:bg-red-600 active:scale-95 transition-all duration-300"
+              className="bg-white text-black font-semibold text-sm px-2 py-1 hover:ng-red-600 lg:px-6 lg:py-2 rounded-full shadow-lg lg:hover:bg-red-600 active:scale-95 transition-all duration-300 lg:-mr-58"
             >
               Log Out
             </button>

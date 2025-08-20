@@ -8,32 +8,35 @@ const LoginPage = () => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("")
   const navigate = useNavigate()
- const handleSubmit = async (e) => {
-  e.preventDefault();
+  const handleSubmit = async (e) => {
+    e.preventDefault();
 
-  try {
-    const response = await api.post("/login", { email, password });
+    try {
+      const response = await api.post("/login", { email, password });
 
-    const userId = response.data._id;
-localStorage.setItem("userId", userId);
+      const userId = response.data._id;
+      localStorage.setItem("userId", userId);
 
 
-    toast.success("Successfully logged in!");
-    navigate("/homepage");
-  } catch (error) {
-    console.log("Failed to log in", error.response?.data || error.message);
-    toast.error(error.response?.data?.message || "Failed to login");
-  }
-};
+      toast.success("Successfully logged in!");
+      navigate("/homepage");
+    } catch (error) {
+      console.log("Failed to log in", error.response?.data || error.message);
+      toast.error(error.response?.data?.message || "Failed to login");
+    }
+  };
 
   return (
     <div>
-      <Navbar/>
+      <Navbar />
       <div className="h-screen bg-gradient-to-t from-blue-500 via-color-base-100 to-color-base-100 flex items-center justify-center">
-        <div className="w-full max-w-md bg-white/90 backdrop-blur-lg rounded-2xl shadow-2xl p-8">
-          <form onSubmit={handleSubmit}>
+        <div className="w-[96%]  lg:w-full lg:max-w-md bg-white/90 backdrop-blur-lg rounded-2xl shadow-2xl p-8">
+          <form onSubmit={handleSubmit} className='flex flex-col gap-5'>
 
-              <div className="text-black">
+            <div className="text-black">
+              <h1 className="text-3xl font-extrabold text-gray-800 mb-6 text-center">
+                Welcome Back 🤌
+              </h1>
               <label className="text-gray-700 font-medium">Email</label>
               <input value={email} onChange={(e) => setEmail(e.target.value)}
                 type="email"
@@ -53,12 +56,12 @@ localStorage.setItem("userId", userId);
 
             <button
               type="submit"
-              className="bg-gradient-to-r bg-blue-500 text-white font-semibold py-3 px-4 rounded-lg shadow-md hover:opacity-90 transition duration-200 mt-3"
+              className="bg-gradient-to-r bg-blue-500 text-white font-semibold w-full py-2 px-4 rounded-lg shadow-md hover:opacity-90 transition duration-200 mt-3"
             >
               Login
             </button>
 
-            <p className='text-black text-center mt-1'>Dont have an accout? <Link to={"/signup"}className='text-blue-500 hover:underline'>Sign up</Link></p>
+            <p className='text-black text-center mt-1'>Don't have an account? <Link to={"/signup"} className='text-blue-500 hover:underline'>Sign up</Link></p>
           </form>
         </div>
       </div>

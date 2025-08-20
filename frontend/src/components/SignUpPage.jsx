@@ -39,7 +39,7 @@ const navigate = useNavigate()
     <>
       <Navbar />
       <div className="h-screen bg-gradient-to-t from-blue-500 via-color-base-100 to-color-base-100 flex items-center justify-center">
-        <div className="w-full max-w-md bg-white/90 backdrop-blur-lg rounded-2xl shadow-2xl p-8">
+        <div className="w-[96%] lg:w-full lg:max-w-md bg-white/90 backdrop-blur-lg rounded-2xl shadow-2xl p-8">
           <h1 className="text-3xl font-extrabold text-gray-800 mb-6 text-center">
             Create Your Account
           </h1>

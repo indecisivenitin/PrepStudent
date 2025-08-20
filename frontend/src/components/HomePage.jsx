@@ -40,7 +40,7 @@ const HomePage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-gray-50 ">
       <Navbar />
 
       <div className="flex flex-1">
@@ -139,11 +139,11 @@ const HomePage = () => {
                 </div>
 
                 <div className="flex flex-wrap gap-4 mt-6">
-                  <Link to={"/chatbot"} className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl font-medium shadow-sm hover:shadow-md transition-all duration-200 flex items-center space-x-2">
+                  <Link to={"/chatbot"} className=" ml-12 lg:ml-0 bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl font-medium shadow-sm hover:shadow-md transition-all duration-200 flex items-center space-x-2">
                     <span>🚀</span>
                     <span>Start New Chat</span>
                   </Link>
-                  <Link to={"/exam"} className="bg-white hover:bg-gray-50 text-gray-700 px-6 py-3 rounded-xl font-medium border border-gray-300 hover:border-gray-400 transition-all duration-200 flex items-center space-x-2">
+                  <Link to={"/exam"} className=" ml-12 lg:ml-0 bg-white hover:bg-gray-50 text-gray-700 px-6 py-3 rounded-xl font-medium border border-gray-300 hover:border-gray-400 transition-all duration-200 flex items-center space-x-2">
                     <span>📝</span>
                     <span>Take a Test</span>
                   </Link>
@@ -163,17 +163,20 @@ const HomePage = () => {
               to="/chatbot"
               className="group text-left block p-6 bg-white rounded-2xl border border-gray-200 hover:border-blue-300 hover:shadow-lg transition-all duration-300"
             >
-              <div className="flex items-start justify-between mb-4">
-                <div className="w-14 h-14 bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center group-hover:scale-105 transition-transform duration-200">
-                  <span role="img" aria-label="Robot emoji" className="text-white text-xl">🤖</span>
+              <div className="flex items-start justify-between mb-4 lg:block">
+                <div className="flex justify-between">
+                  <div className="w-14 h-14 bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center group-hover:scale-105 transition-transform duration-200">
+                    <span role="img" aria-label="Robot emoji" className="text-white text-xl">🤖</span>
+                  </div>
+                  <div className="w-6 h-6 bg-blue-100 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                    <span role="img" aria-label="Right arrow" className="text-blue-600 text-sm"></span>
+                  </div>
                 </div>
-                <div className="w-6 h-6 bg-blue-100 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                  <span role="img" aria-label="Right arrow" className="text-blue-600 text-sm">→</span>
-                </div>
+                <h3 className="mt-3 mr-20 text-lg font-semibold text-gray-800 mb-2 group-hover:text-blue-600 transition-colors">
+                  AI Tutoring
+                </h3>
               </div>
-              <h3 className="text-lg font-semibold text-gray-800 mb-2 group-hover:text-blue-600 transition-colors">
-                AI Tutoring
-              </h3>
+
               <p className="text-gray-600 text-sm leading-relaxed">
                 Get personalized help with any subject. Ask questions and receive detailed explanations tailored to your learning style.
               </p>
@@ -181,19 +184,21 @@ const HomePage = () => {
 
             <Link
               to="/exam"
-              className="group text-left block p-6 bg-white rounded-2xl border border-gray-200 hover:border-green-300 hover:shadow-lg transition-all duration-300" 
+              className="group text-left block p-6 bg-white rounded-2xl border border-gray-200 hover:border-green-300 hover:shadow-lg transition-all duration-300"
             >
-              <div className="flex items-start justify-between mb-4">
-                <div className="w-14 h-14 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center group-hover:scale-105 transition-transform duration-200">
-                  <span role="img" aria-label="Test emoji" className="text-white text-xl">📝</span>
+              <div className="flex items-start justify-between mb-4 lg:block">
+                <div className="flex justify-between">
+                  <div className="w-14 h-14 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center group-hover:scale-105 transition-transform duration-200">
+                    <span role="img" aria-label="Test emoji" className="text-white text-xl">📝</span>
+                  </div>
+                  <div className="w-6 h-6 bg-green-100 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                    <span role="img" aria-label="Right arrow" className="text-green-600 text-sm">→</span>
+                  </div>
                 </div>
-                <div className="w-6 h-6 bg-green-100 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                  <span role="img" aria-label="Right arrow" className="text-green-600 text-sm">→</span>
-                </div>
+                <h3 className=" mt-3 mr-22 text-lg font-semibold text-gray-800 mb-2 group-hover:text-green-600 transition-colors">
+                  Take Test
+                </h3>
               </div>
-              <h3 className="text-lg font-semibold text-gray-800 mb-2 group-hover:text-green-600 transition-colors">
-                Take Test
-              </h3>
               <p className="text-gray-600 text-sm leading-relaxed">
                 Test your knowledge on different subjects with curated quizzes and instant feedback to track your learning progress.
               </p>
@@ -216,7 +221,7 @@ const HomePage = () => {
               </p>
             </div>
           </div>
- 
+
           <div className="bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200 rounded-2xl p-6">
             <div className="flex items-start space-x-4">
               <div className="w-12 h-12 bg-gradient-to-br from-amber-400 to-orange-500 rounded-2xl flex items-center justify-center flex-shrink-0">
@@ -224,20 +229,20 @@ const HomePage = () => {
               </div>
               <div className="flex-1">
                 <h3 className="text-lg font-semibold text-gray-800 mb-3">Study Tips & Best Practices</h3>
-                <div className="grid md:grid-cols-2 gap-4 text-sm text-gray-700">
-                  <div className="flex items-start space-x-2">
+                <div className="grid grid-cols-1  lg:grid-cols-2 gap-4 text-sm text-gray-700">
+                  <div className="-ml-14 lg:ml-0 flex items-start space-x-2">
                     <span className="w-1.5 h-1.5 bg-amber-500 rounded-full mt-2 flex-shrink-0"></span>
                     <span>Use the sidebar to revisit previous conversations and build on past learning</span>
                   </div>
-                  <div className="flex items-start space-x-2">
+                  <div className="-ml-14 lg:ml-0 flex items-start space-x-2">
                     <span className="w-1.5 h-1.5 bg-amber-500 rounded-full mt-2 flex-shrink-0"></span>
                     <span>Ask specific, detailed questions to get the most comprehensive explanations</span>
                   </div>
-                  <div className="flex items-start space-x-2">
+                  <div className="-ml-14 lg:ml-0 flex items-start space-x-2">
                     <span className="w-1.5 h-1.5 bg-amber-500 rounded-full mt-2 flex-shrink-0"></span>
                     <span>Try different subjects - math, science, history, literature, and more</span>
                   </div>
-                  <div className="flex items-start space-x-2">
+                  <div className="-ml-14 lg:ml-0 flex items-start space-x-2">
                     <span className="w-1.5 h-1.5 bg-amber-500 rounded-full mt-2 flex-shrink-0"></span>
                     <span>Request examples and practice problems to reinforce your understanding</span>
                   </div>
